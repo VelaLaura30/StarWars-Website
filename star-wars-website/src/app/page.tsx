@@ -11,7 +11,7 @@ function Home() {
 
   return (
     <Container sx={{ py: 4 }} component="main">
-      <Typography variant="h3" component="h1" mb={3}>Star Wars Fans</Typography>
+      <Typography variant="h3" component="h1" sx={{ mb: 3 }}>Star Wars Fans</Typography>
       <CharacterList onSelect={id => router.push(`/?character=${encodeURIComponent(id)}`, { scroll: false })} />
       {selected && <CharacterModal id={selected} onClose={() => router.push('/', { scroll: false })} />}
     </Container>
