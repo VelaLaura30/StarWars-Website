@@ -41,7 +41,7 @@ export default function CharacterList({ onSelect }: { onSelect: (id: string) => 
         </Box>
       )}
       {pageInfo?.hasNextPage && (
-        <Box textAlign="center" mt={3}>
+       <Box sx={{ textAlign: 'center', mt: 3 }}>
           <Button variant="outlined" disabled={loading}
             onClick={() => fetchMore({ variables: { after: pageInfo.endCursor } })}>
             {loading ? 'Cargando…' : 'Cargar más'}
